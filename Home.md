@@ -1,5 +1,10 @@
-Welcome to the renderdistancecycler wiki!
+### Welcome to the Render Distance Cycler wiki!
 
-why am I even creating this, all you need to do is press either F3 + F to increase your renderdistance or F3 + Shift + F to decrease it.
+The project is a Fabric mod for 1.21.6-11 that adds two functions.
 
-yea so its forked, cuz the old version broke after 1.21.6, so here you go :)
+#
+1.
+It re-enables the `F3` + `F` and `F3` + `Shift` + `F` Keybinds, which will increase or decrease your render distance. This function was removed by  Mojang in the snapshot 22w12A.
+
+2.
+The command `/renderDistance <number>` has been added. This will get you your current render distance when no number is specified. If you input a number, it will change your render distance to said number. The minimal possible value is 2. When the specified value is greater than Minecraft maximum value, the highest possible number is used.
