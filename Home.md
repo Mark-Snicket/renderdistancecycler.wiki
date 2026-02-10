@@ -1,6 +1,6 @@
 ### Welcome to the Render Distance Cycler wiki!
 
-The project is a Fabric mod for 1.21.6-11 that adds two functions.
+The project is a Fabric mod for 1.21.6-11, which adds 2 functions.
 
 #
 1.
